@@ -47,4 +47,20 @@ public class VehicleService {
 
         return vehicleRepository.save(currentVehicle);
     }
+
+    public List<Vehicle> getVehiclesByMake(String make) {
+        return vehicleRepository.findByMake(make);
+    }
+
+    public List<Vehicle> getVehiclesByModel(String model ) {
+        return vehicleRepository.findByModel(model);
+    }
+
+    public List<Vehicle> getVehiclesByColor(String color ) {
+        return vehicleRepository.findByColor(color);
+    }
+
+    public List<Vehicle> getVehiclesByType(String type ) {
+        return vehicleRepository.findByType(type);
+    }
 }
