@@ -37,5 +37,14 @@ public class VehicleService {
 
         Vehicle currentVehicle = getVehicleByVin(vin);
 
+        currentVehicle.setYear(vehicle.getYear());
+        currentVehicle.setMake(vehicle.getMake());
+        currentVehicle.setModel(vehicle.getModel());
+        currentVehicle.setType(vehicle.getType());
+        currentVehicle.setColor(vehicle.getColor());
+        currentVehicle.setOdometer(vehicle.getOdometer());
+        currentVehicle.setPrice(vehicle.getPrice());
+
+        return vehicleRepository.save(currentVehicle);
     }
 }
