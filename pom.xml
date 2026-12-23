@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.pluralsight</groupId>
-	<artifactId>demo</artifactId>
+	<artifactId>car-dealership-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
+	<name>car-dealership-api</name>
 	<description/>
 	<url/>
 	<licenses>
